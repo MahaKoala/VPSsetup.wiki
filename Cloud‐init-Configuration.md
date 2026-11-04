@@ -13,7 +13,7 @@ write_files:
     permissions: '0600'
     content: |
       # Identity
-      VPS_USER="pink"
+      VPS_USER="maha"
       VPS_USER_SHELL="/bin/bash"
       VPS_HOSTNAME="hel4.deployed.digital"
       VPS_HOSTNAME_PREFIX="deployeddigital"
@@ -75,7 +75,7 @@ write_files:
       # 1. Configure swap
       # ---------------------------------
       if [ ! -f /swapfile ]; then
-        fallocate -l 1G /swapfile
+        fallocate -l 4G /swapfile
         chmod 600 /swapfile
         mkswap /swapfile
       fi
